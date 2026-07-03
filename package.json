@@ -1,0 +1,9 @@
+{
+  "name": "ubi-reality-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static UBI Reality Check awareness dashboard.",
+  "scripts": {
+    "preview": "npx serve . -l 4173"
+  }
+}
